@@ -46,6 +46,7 @@ Certains mots dans la traduction ont un équivalent français utilisé uniformé
 | Warp                         | Englober / Entourer                    |
 | Slot (verbe *to slot*)       | Inclure / Injecter / Insérer           |
 | Fetch                        | Importer / Récupérer / Chercher        |
+| Endpoint                     | Point d'arrêt                          |
 
 > ⚠️ En travaux !
 
