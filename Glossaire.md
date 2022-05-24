@@ -1,5 +1,3 @@
-# Glossaire
-
 Le glossaire est là pour définir les mots, traductions et orientations concernant la traduction Française de la documentation d'Astro
 
 Certains mots jugés comme "intégrant" à Astro n'auront pas de traduction car étant une pars conséquente de son environment
