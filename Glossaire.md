@@ -47,6 +47,8 @@ Certains mots dans la traduction ont un équivalent français utilisé uniformé
 | Slot (verbe *to slot*)       | Inclure / Injecter / Insérer           |
 | Fetch                        | Importer / Récupérer / Chercher        |
 | Endpoint                     | Point d'arrêt                          |
+| Island architecture          | Architecture Isolée                    |
+| Partial Hydration            | Hydratation Partielle                  |
 
 > ⚠️ En travaux !
 
