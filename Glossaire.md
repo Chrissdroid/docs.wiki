@@ -18,6 +18,8 @@ Ces mot sont considérés comme des nom propre du a leurs origines anglaises, pr
 | Fragment          | Est un concept lié au code, le plus souvent dans le web ou dans les interfaces, c'est un élément éphémère utilisé pour grouper plusieurs éléments ensembles | Est souvent écris sous sa forme HTML (`<Fragment> </Fragment>` ou `<> </>`) mais peux être spécifié comme tel dans le texte
 | Package           | Peux être traduit par “Module” ou “Librairie” par certain, parlant d'un packet NPM, n'as pas besoin de traduction car couramment utilisé dans le code | Utilisé en parlant d'un packet NPM ou d'une installation à effectuer pour une intégration Astro
 | Build             | Dans le contexte d'un langage utilisant une étape de compilation, on parle de compilation / transpilation | Ce mot est a utiliser que dans le cadre où l'on parle de l'étape de compilation via la commande `astro build` servant à sortir un résultat compatible pour les navigateur et optimisé par Astro
+| Frontend          |
+| Backend           |
 | Markdown, Astro, JavaScript, TypeScript, React, Vue, Svelte, Lit, Solid | Tout les noms de packages / langage prennent une majuscule car considéré comme des nom propres a ces environnements | Utilisé partout sur la docs de façon universel, dois toujours porter une majuscule
 
 > Et non je ne parlerais pas du mot “Cadriciel”
