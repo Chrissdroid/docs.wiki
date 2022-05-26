@@ -51,6 +51,7 @@ Certains mots dans la traduction ont un équivalent français utilisé uniformé
 | Endpoint                     | Point d'arrêt                          |
 | Island architecture          | Architecture Isolée                    |
 | Partial Hydration            | Hydratation Partielle                  |
+| Scope / Scoped               | Limité / Délimité                      |
 
 > ⚠️ En travaux !
 
